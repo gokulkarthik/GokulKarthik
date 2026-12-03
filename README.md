@@ -30,18 +30,18 @@
 
 <!-- profile-stats:start -->
 
-## Open Source · ⭐&nbsp;737&nbsp;stars&nbsp;·&nbsp;🍴&nbsp;196&nbsp;forks
+## Open Source · ⭐&nbsp;739&nbsp;stars&nbsp;·&nbsp;🍴&nbsp;196&nbsp;forks
 
 ### Top repositories
 
-- [AI4Bharat/Indic-TTS](https://github.com/AI4Bharat/Indic-TTS) · ⭐&nbsp;432&nbsp;·&nbsp;🍴&nbsp;98
+- [AI4Bharat/Indic-TTS](https://github.com/AI4Bharat/Indic-TTS) · ⭐&nbsp;434&nbsp;·&nbsp;🍴&nbsp;98
 - [gokulkarthik/hateclipper](https://github.com/gokulkarthik/hateclipper) · ⭐&nbsp;61&nbsp;·&nbsp;🍴&nbsp;11
 - [gokulkarthik/NPTEL-Social-Networks](https://github.com/gokulkarthik/NPTEL-Social-Networks) · ⭐&nbsp;58&nbsp;·&nbsp;🍴&nbsp;47
 - [gokulkarthik/text2speech](https://github.com/gokulkarthik/text2speech) · ⭐&nbsp;58&nbsp;·&nbsp;🍴&nbsp;8
 - [gokulkarthik/Deep-Learning-Projects.pytorch](https://github.com/gokulkarthik/Deep-Learning-Projects.pytorch) · ⭐&nbsp;46&nbsp;·&nbsp;🍴&nbsp;10
 - [gokulkarthik/LSTNet.pytorch](https://github.com/gokulkarthik/LSTNet.pytorch) · ⭐&nbsp;33&nbsp;·&nbsp;🍴&nbsp;6
 
-<sub>Updated 30 Nov 2026</sub>
+<sub>Updated 3 Dec 2026</sub>
 
 <!-- profile-stats:end -->
 
