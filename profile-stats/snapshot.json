@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-08T14:31:23.293Z",
+  "updatedAt": "2026-12-13T17:51:51.333Z",
   "projects": 25,
-  "stars": 749,
-  "forks": 196,
+  "stars": 748,
+  "forks": 197,
   "topRepositories": [
     {
       "name": "AI4Bharat/Indic-TTS",
-      "stars": 444,
-      "forks": 98
+      "stars": 443,
+      "forks": 99
     },
     {
       "name": "gokulkarthik/hateclipper",
